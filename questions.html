@@ -4,17 +4,27 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Feedback | Elliot's Bench</title>
+    <link rel="icon" type="image/png" href="assets/elliots-bench-logo.png" />
+    <link rel="alternate" type="application/rss+xml" title="Elliot's Bench RSS" href="rss.xml" />
+    <meta property="og:site_name" content="Elliot's Bench" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Feedback | Elliot's Bench" />
+    <meta property="og:description" content="Two Sides. One Law. A legal news journal for pre-law students, lawyers, and the curious." />
+    <meta name="twitter:card" content="summary" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="index.html"><span class="brand-mark"><img src="assets/elliots-bench-logo.png" alt="" /></span><span>Elliot's Bench</span></a>
+      <a class="brand" href="index.html"><span class="brand-mark"><img src="assets/elliots-bench-logo.png" alt="" /></span><span class="brand-copy"><span>Elliot's Bench</span><span>For pre-law, lawyers & the curious</span></span></a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
       <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="index.html">Feed</a>
         <a href="daily-docket.html">Daily Docket</a>
-        <a href="posts.html">Posts</a>
-        <a href="why.html">Why This Exists</a>
-        <a class="active" href="questions.html">Feedback</a>
+        <a href="archive.html">Archive</a>
+        <a href="posts.html">Briefs</a>
+        <a href="why.html">Why</a>
+        <a href="readers.html">Readers</a>
+        <a href="questions.html">Feedback</a>
       </nav>
     </header>
 
@@ -29,21 +39,28 @@
       </section>
 
       <section class="contact-layout">
-        <form class="contact-form" name="feedback" method="POST" data-netlify="true" action="thank-you.html">
+        <form class="contact-form" name="feedback" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you">
           <input type="hidden" name="form-name" value="feedback" />
+          <input type="hidden" name="subject" value="Elliot's Bench — new feedback message" />
+          <p class="honeypot" aria-hidden="true"><label>Don't fill this out: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
           <label>
             Name
-            <input type="text" name="name" placeholder="Your name" />
+            <input type="text" name="name" placeholder="Your name" autocomplete="name" />
           </label>
           <label>
-            Email
-            <input type="email" name="email" placeholder="you@example.com" />
+            Email (required, so Elliot can reply)
+            <input type="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+          </label>
+          <label>
+            Subject
+            <input type="text" name="topic" placeholder="Topic idea, correction, or question" />
           </label>
           <label>
             Topic, correction, or note
-            <textarea name="message" rows="6" placeholder="What legal issue should Elliot's Bench break down?"></textarea>
+            <textarea name="message" rows="6" placeholder="What legal issue should Elliot's Bench break down?" required></textarea>
           </label>
-          <button class="button primary" type="submit">Send feedback</button>
+          <button class="button primary" type="submit">Send to Elliot</button>
+          <p class="form-note">Messages go to Elliot's inbox — he reads and replies personally. Prefer email? Write to <a href="mailto:elliot.stolyarov@gmail.com?subject=Elliot%27s%20Bench%20feedback">elliot.stolyarov@gmail.com</a>.</p>
         </form>
 
         <aside class="contact-note">
@@ -53,17 +70,17 @@
             values, and plausible arguments on both sides.
           </p>
           <p>
-            Page name options I considered: Feedback, Contact, Submit a Topic, Ask the
-            Bench, and Send a Docket Tip. I recommend Feedback for now because it covers
-            questions, corrections, and post ideas.
+            Corrections are especially welcome — if a claim needs a better source, say which story and what you found. Hover any underlined claim on the site to see where it came from.
           </p>
         </aside>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>Elliot's Bench</p>
+      <p><strong>Elliot's Bench</strong> — Two Sides. One Law.</p>
+      <p><a href="index.html">Feed</a> · <a href="daily-docket.html">Daily Docket</a> · <a href="archive.html">Archive</a> · <a href="posts.html">Bench Briefs</a> · <a href="why.html">Why This Exists</a> · <a href="readers.html">Readers</a> · <a href="questions.html">Feedback</a></p>
     </footer>
+    <script src="site-config.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

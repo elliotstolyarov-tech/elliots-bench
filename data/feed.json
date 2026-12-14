@@ -1,0 +1,464 @@
+{
+  "site": "Elliot's Bench",
+  "edition": "Week of December 14, 2026",
+  "generated_at": "2026-12-14T17:40:00Z",
+  "last_updated": "2026-12-14T17:40:00Z",
+  "note": "Curated items carry analysis and Red Rick / Blue Sue takes. Auto-added items are headline + source only, marked developing, with no invented analysis.",
+  "items": [
+    {
+      "id": "ten-commandments",
+      "title": "Supreme Court leaves Ten Commandments classroom laws in place",
+      "dek": "Cert. denied in the Texas and Louisiana display cases — the mandates operate for now, but the Court did not rule them constitutional.",
+      "category": "First Amendment",
+      "tags": [
+        "Supreme Court",
+        "Establishment Clause",
+        "Schools"
+      ],
+      "published_at": "2026-12-14T12:00:00-05:00",
+      "url": "daily-docket.html#ten-commandments",
+      "turn": "Whether Stone v. Graham is still good law after recent religious-liberty cases.",
+      "chat": [
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "States get to decide what hangs in their own classrooms. A passive, historical display isn't the government establishing a church — and the Fifth Circuit read the coach-prayer case right."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "Stone struck down a nearly identical law in 1980. Compelling a religious text in every public classroom, in front of a captive audience of kids, is endorsement — silence from the Court doesn't make it neutral."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "But a denial isn't a merits win for either of us. If a different circuit rules the other way, that's the case that forces the real answer."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "Agreed on the procedure. Until then, families who object live under a law the Court hasn't actually upheld."
+        }
+      ],
+      "type": "curated",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "citations": [
+        {
+          "claim": "Cert. denied in the Texas and Louisiana Ten Commandments display cases",
+          "source": "Reuters",
+          "date": "Dec. 14, 2026",
+          "url": "https://www.reuters.com/world/us/us-supreme-court-leaves-rulings-allowing-ten-commandments-public-schools-place-2026-12-14/"
+        },
+        {
+          "claim": "Cert. denied in the Texas and Louisiana Ten Commandments display cases",
+          "source": "USA TODAY",
+          "date": "Dec. 14, 2026",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/14/supreme-court-10-commandments-public-schools-texas/93189524007/"
+        }
+      ],
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us/us-supreme-court-leaves-rulings-allowing-ten-commandments-public-schools-place-2026-12-14/"
+    },
+    {
+      "id": "kalshi",
+      "title": "Massachusetts' top court: Kalshi's sports contracts need a state license",
+      "dek": "First state high court to uphold an injunction against Kalshi — is a bet on Sunday's game a federal 'swap' or state-regulated gambling?",
+      "category": "Federalism",
+      "tags": [
+        "Gambling",
+        "Preemption",
+        "Massachusetts"
+      ],
+      "published_at": "2026-12-14T12:00:00-05:00",
+      "url": "daily-docket.html#kalshi",
+      "turn": "The definition of 'swap' allocates an entire industry between Washington and the states.",
+      "chat": [
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "States have regulated gambling for a century. Calling a sports bet a 'swap' shouldn't let a company skip licensing, age checks, and consumer protection."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "Congress put derivatives under the CFTC in Dodd-Frank for a reason — one national market, not fifty licensing regimes. If these are swaps, federal law preempts."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "Chief Justice Budd's point was these contracts don't hedge risk or discover prices like real swaps. The label shouldn't decide it; the function should."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "Fair — which is why this likely ends at the U.S. Supreme Court. Somebody has to define the word for the whole country."
+        }
+      ],
+      "type": "curated",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "citations": [
+        {
+          "claim": "Massachusetts SJC unanimously upheld the Kalshi injunction",
+          "source": "Reuters",
+          "date": "Dec. 14, 2026",
+          "url": "https://www.reuters.com/world/top-massachusetts-court-bars-kalshi-allowing-sports-bets-prediction-market-2026-12-14/"
+        },
+        {
+          "claim": "Massachusetts SJC unanimously upheld the Kalshi injunction",
+          "source": "CoinDesk",
+          "date": "Dec. 14, 2026",
+          "url": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting"
+        }
+      ],
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/top-massachusetts-court-bars-kalshi-allowing-sports-bets-prediction-market-2026-12-14/"
+    },
+    {
+      "id": "pronouns",
+      "title": "Court turns away teacher's challenge to pronoun rules",
+      "dek": "Cert. denied in the Montgomery County pronoun case; the Fourth Circuit's ruling for the district stands, unendorsed.",
+      "category": "Religion & Speech",
+      "tags": [
+        "Supreme Court",
+        "Public employees",
+        "Schools"
+      ],
+      "published_at": "2026-12-14T12:00:00-05:00",
+      "url": "daily-docket.html#pronouns",
+      "turn": "Is a teacher addressing a student speaking as the government or as herself?",
+      "chat": [
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "This is compelled speech on a contested question, and it burdens religious exercise. The same district lost last year on parental opt-outs — parents and teachers keep winning the principle, just not this case."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "When a teacher is on duty, she's delivering the school's program, not her own message. Neutral workplace rules that incidentally burden religion have been allowed since Smith in 1990."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "Then the fight is over classification — government speech or personal speech. That label picks the test before anyone argues the merits."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "Exactly. And a denial of review settles nothing nationally; another circuit could frame it the other way."
+        }
+      ],
+      "type": "curated",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "citations": [
+        {
+          "claim": "Cert. denied in the Montgomery County teacher-pronoun case",
+          "source": "USA TODAY",
+          "date": "Dec. 14, 2026",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/14/supreme-court-religion-pronouns-schools-lgbtq/93087387007/"
+        }
+      ],
+      "source": "USA TODAY",
+      "source_url": "https://www.usatoday.com/story/news/politics/2026/12/14/supreme-court-religion-pronouns-schools-lgbtq/93087387007/"
+    },
+    {
+      "id": "us-attorneys",
+      "title": "Who picks a U.S. attorney when the Senate hasn't?",
+      "dek": "The Court will hear the acting-U.S.-attorney appeals (Sarcone, Chattah) — bridge to confirmation, or workaround around it?",
+      "category": "Separation of Powers",
+      "tags": [
+        "Supreme Court",
+        "Appointments",
+        "DOJ"
+      ],
+      "published_at": "2026-12-11T12:00:00-05:00",
+      "url": "daily-docket.html#us-attorneys",
+      "turn": "Whether the Vacancies Act is a bridge to confirmation or a workaround — and what happens to subpoenas signed without lawful authority.",
+      "chat": [
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "U.S. attorneys require Senate confirmation. Sequencing interim appointments to keep unconfirmed picks in office indefinitely reads the confirmation requirement out of the process."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "The Vacancies Act exists so offices don't sit empty. The administration followed the statutory sequence — if Congress wants a shorter bridge, Congress can amend it."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "But if the appointments were unlawful, indictments and subpoenas signed under them are at risk. That's not abstract separation-of-powers theory."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "Which is exactly why the Court took it. Prosecutors and defendants both need to know whose signature counts."
+        }
+      ],
+      "type": "curated",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "citations": [
+        {
+          "claim": "Court granted the Sarcone/Chattah acting-U.S.-attorney appeals",
+          "source": "USA TODAY",
+          "date": "Dec. 11, 2026",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/11/supreme-court-trump-us-attorneys-prosecutors/92869792007/"
+        }
+      ],
+      "source": "USA TODAY",
+      "source_url": "https://www.usatoday.com/story/news/politics/2026/12/11/supreme-court-trump-us-attorneys-prosecutors/92869792007/"
+    },
+    {
+      "id": "salazar",
+      "title": "A video-store privacy law walks into a website",
+      "dek": "Salazar v. Paramount Global: unanimous Court reads the 1988 Video Privacy Protection Act by its text — 'any' good or service means any.",
+      "category": "Privacy",
+      "tags": [
+        "Supreme Court",
+        "Textualism",
+        "Tech"
+      ],
+      "published_at": "2026-12-09T12:00:00-05:00",
+      "url": "daily-docket.html#salazar",
+      "turn": "Textualism's reach: words written for video stores now govern tracking pixels.",
+      "chat": [
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "Justice Gorsuch followed the text Congress wrote. If 'consumer' is too broad for the internet age, that's Congress's fix to make, not the Court's rewrite."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "I can agree on text and still worry about the result: a 1988 rental-records law becoming a general web-privacy statute, one pixel lawsuit at a time."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "Then we agree on the turn, if not the taste — who updates old statutes for new technology, courts or Congress?"
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "And note what wasn't decided: whether tracking pixels actually violate the Act. That's the next fight below."
+        }
+      ],
+      "type": "curated",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "citations": [
+        {
+          "claim": "Unanimous Court read VPPA 'consumer' to cover any good or service",
+          "source": "Supreme Court granted & noted list (PDF)",
+          "date": "2026 term",
+          "url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+        },
+        {
+          "claim": "Unanimous Court read VPPA 'consumer' to cover any good or service",
+          "source": "Recording Law summary",
+          "date": "Dec. 10, 2026",
+          "url": "https://www.recordinglaw.com/news/scotus-vppa-salazar-paramount-decision/"
+        }
+      ],
+      "source": "Supreme Court granted & noted list (PDF)",
+      "source_url": "https://www.supremecourt.gov/orders/26grantednotedlist.pdf"
+    },
+    {
+      "id": "brief-campus-speech",
+      "title": "When Can a Public College Regulate Campus Speech?",
+      "dek": "First Amendment framework for speech rights vs. campus safety.",
+      "category": "Constitutional Law",
+      "tags": [
+        "Bench Brief"
+      ],
+      "published_at": "2026-12-14T09:00:00-05:00",
+      "url": "post-campus-speech.html",
+      "type": "brief",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "turn": "",
+      "chat": []
+    },
+    {
+      "id": "brief-presidential-immunity",
+      "title": "Presidential Immunity, Briefed",
+      "dek": "What immunity covers, what it doesn't, and where the line is litigated.",
+      "category": "Separation of Powers",
+      "tags": [
+        "Bench Brief"
+      ],
+      "published_at": "2026-12-14T09:00:00-05:00",
+      "url": "post-presidential-immunity.html",
+      "type": "brief",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "turn": "",
+      "chat": []
+    },
+    {
+      "id": "brief-chevron",
+      "title": "After Chevron: Who Interprets Ambiguous Statutes?",
+      "dek": "The end of mandatory deference and what replaces it.",
+      "category": "Administrative Law",
+      "tags": [
+        "Bench Brief"
+      ],
+      "published_at": "2026-12-14T09:00:00-05:00",
+      "url": "post-chevron.html",
+      "type": "brief",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "turn": "",
+      "chat": []
+    },
+    {
+      "id": "brief-affirmative-action",
+      "title": "Affirmative Action After the Harvard/UNC Cases",
+      "dek": "Race-conscious admissions, equal protection, and what colleges may still do.",
+      "category": "Equal Protection",
+      "tags": [
+        "Bench Brief"
+      ],
+      "published_at": "2026-12-14T09:00:00-05:00",
+      "url": "post-affirmative-action.html",
+      "type": "brief",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "turn": "",
+      "chat": []
+    },
+    {
+      "id": "brief-dobbs",
+      "title": "Dobbs and the Return to the States",
+      "dek": "Substantive due process, precedent, and state-by-state abortion law.",
+      "category": "Constitutional Law",
+      "tags": [
+        "Bench Brief"
+      ],
+      "published_at": "2026-12-14T09:00:00-05:00",
+      "url": "post-dobbs.html",
+      "type": "brief",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "turn": "",
+      "chat": []
+    },
+    {
+      "id": "brief-bruen",
+      "title": "Bruen and the History-and-Tradition Test",
+      "dek": "Second Amendment methodology after Bruen.",
+      "category": "Second Amendment",
+      "tags": [
+        "Bench Brief"
+      ],
+      "published_at": "2026-12-14T09:00:00-05:00",
+      "url": "post-bruen.html",
+      "type": "brief",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "turn": "",
+      "chat": []
+    },
+    {
+      "id": "brief-west-virginia-epa",
+      "title": "West Virginia v. EPA and Major Questions",
+      "dek": "When agencies need clear congressional authorization.",
+      "category": "Administrative Law",
+      "tags": [
+        "Bench Brief"
+      ],
+      "published_at": "2026-12-14T09:00:00-05:00",
+      "url": "post-west-virginia-epa.html",
+      "type": "brief",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "turn": "",
+      "chat": []
+    }
+  ]
+}

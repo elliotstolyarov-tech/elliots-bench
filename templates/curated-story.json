@@ -1,0 +1,56 @@
+{
+  "_how_to_use": "Copy this object into data/feed.json items[], fill every field, add the same story + text chain to that day's daily-docket edition, and link url to its anchor. Red Rick = Republican take, Blue Sue = Democrat take: strongest version of each side, respectful, no caricatures. Sources must be real and linked in the docket edition. CITATIONS REQUIRED: every factual claim needs a citations[] entry (claim/source/date/url, real sources only) and a matching hover <span class=\"source-note\"> in the docket HTML.",
+  "id": "short-slug",
+  "title": "Headline in plain English",
+  "dek": "One or two sentences: what happened and why it matters. Label procedure honestly (cert. denied is not a merits ruling).",
+  "category": "First Amendment",
+  "tags": [
+    "Supreme Court",
+    "Schools"
+  ],
+  "published_at": "2026-12-15T12:00:00-05:00",
+  "url": "daily-docket.html#short-slug",
+  "type": "curated",
+  "status": "curated",
+  "week": "2026-12-14",
+  "audience": [
+    "pre-law",
+    "lawyers",
+    "public"
+  ],
+  "turn": "The rule, fact, or definition the fight actually hinges on.",
+  "chat": [
+    {
+      "who": "rick",
+      "name": "Red Rick",
+      "party": "Republican",
+      "text": "Rick's strongest opening take."
+    },
+    {
+      "who": "sue",
+      "name": "Blue Sue",
+      "party": "Democrat",
+      "text": "Sue's strongest reply."
+    },
+    {
+      "who": "rick",
+      "name": "Red Rick",
+      "party": "Republican",
+      "text": "Rick concedes the fair point, holds his line."
+    },
+    {
+      "who": "sue",
+      "name": "Blue Sue",
+      "party": "Democrat",
+      "text": "Sue names what happens next."
+    }
+  ],
+  "citations": [
+    {
+      "claim": "The exact factual claim as stated in the story",
+      "source": "Outlet / primary source name",
+      "date": "Dec. 15, 2026",
+      "url": "https://example.com/real-source-link"
+    }
+  ]
+}
