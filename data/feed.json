@@ -1,10 +1,203 @@
 {
   "site": "Elliot's Bench",
   "edition": "Week of December 14, 2026",
-  "generated_at": "2026-12-14T17:40:00Z",
-  "last_updated": "2026-12-14T17:40:00Z",
+  "generated_at": "2026-12-15T12:30:00Z",
+  "last_updated": "2026-12-15T12:30:00Z",
   "note": "Curated items carry analysis and Red Rick / Blue Sue takes. Auto-added items are headline + source only, marked developing, with no invented analysis.",
   "items": [
+    {
+      "id": "fema-grants",
+      "title": "Judge strikes election and immigration strings on FEMA grants",
+      "dek": "A federal judge barred DHS from conditioning counterterrorism grants on election-policy changes or immigration cooperation — Congress, not the agency, controls the spending terms.",
+      "category": "Federalism",
+      "tags": [
+        "Grants",
+        "Elections",
+        "Immigration",
+        "Spending Power"
+      ],
+      "published_at": "2026-12-15T07:30:00-05:00",
+      "url": "daily-docket.html#fema-grants",
+      "turn": "Whether grant conditions must be reasonably related to the program Congress funded — and clear enough that states know the deal when they take the money.",
+      "chat": [
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "Congress funded counterterrorism preparedness. An agency can't rewrite that deal to buy election rules and immigration enforcement Congress never enacted."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "The executive still has to run grant programs, and election security and immigration cooperation are legitimate federal interests. Conditions are how Washington sets priorities."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "Then ask Congress to write them into the statute. Even a Trump-appointed judge called these unprecedented, ambiguous, and unduly coercive."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "Fair point on process — if the conditions matter, they should survive rulemaking and a clear statement from Congress, not just a grant notice."
+        }
+      ],
+      "type": "curated",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "citations": [
+        {
+          "claim": "Judge McElroy ruled for 25 states and D.C. that DHS unlawfully conditioned FEMA grants",
+          "source": "Reuters",
+          "date": "Dec. 14, 2026",
+          "url": "https://www.reuters.com/legal/government/us-judge-blocks-trump-administrations-election-immigration-conditions-2026-12-14/"
+        },
+        {
+          "claim": "The order vacated immigration, election, and termination conditions on about $2 billion in grants and required new award letters within seven days",
+          "source": "Associated Press",
+          "date": "Dec. 15, 2026",
+          "url": "https://businessmirror.com.ph/2026/12/15/judge-again-orders-trump-administration-to-remove-immigration-enforcement-rules-from-fema-grants/"
+        }
+      ],
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/government/us-judge-blocks-trump-administrations-election-immigration-conditions-2026-12-14/"
+    },
+    {
+      "id": "comey-dismissal",
+      "title": "Comey leak case dismissed: an information is not an indictment",
+      "dek": "A Trump-appointed judge held the 10-year clock required a grand-jury indictment; the placeholder criminal information was a 'legal nullity.' The merits were not decided.",
+      "category": "Criminal Procedure",
+      "tags": [
+        "Statute of Limitations",
+        "Grand Jury",
+        "DOJ"
+      ],
+      "published_at": "2026-12-15T07:30:00-05:00",
+      "url": "daily-docket.html#comey-dismissal",
+      "turn": "The indictment/information distinction: which charging document stops which limitations clock.",
+      "chat": [
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "If Comey leaked national-defense information, that deserves a real prosecution — but it has to be brought the way the statute requires, through a grand jury."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "Agreed on the rule, and note the context: this was the third prosecution of a Trump critic, filed as a placeholder days before the clock ran out."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "The judge didn't rule on the merits, and a timely indictment on newer conduct isn't barred. DOJ said 'onward' — the legal path still exists if the facts support it."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "Which is exactly the safeguard working: prosecutors must persuade a grand jury in time, not park charges in a filing no grand jury approved."
+        }
+      ],
+      "type": "curated",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "citations": [
+        {
+          "claim": "Judge McFadden dismissed charges brought by criminal information meant to stop the 10-year statute of limitations",
+          "source": "Reuters",
+          "date": "Dec. 14, 2026",
+          "url": "https://www.reuters.com/world/us-judge-dismisses-trump-dojs-latest-prosecution-ex-fbi-chief-comey-2026-12-14/"
+        },
+        {
+          "claim": "McFadden held the 10-year timeline applies only to grand-jury indictments, not informations",
+          "source": "USA TODAY",
+          "date": "Dec. 14, 2026",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/14/james-comey-washington-criminal-case-dismissed/93235728007/"
+        }
+      ],
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us-judge-dismisses-trump-dojs-latest-prosecution-ex-fbi-chief-comey-2026-12-14/"
+    },
+    {
+      "id": "fifa-citations",
+      "title": "55 fabricated citations sink a lawsuit against FIFA",
+      "dek": "A judge dismissed an antitrust suit with prejudice after plaintiffs' lawyers filed briefs with 55 fabricated legal citations and left sanctions unpaid — a warning for every future lawyer using AI.",
+      "category": "Legal Profession",
+      "tags": [
+        "AI",
+        "Sanctions",
+        "Ethics"
+      ],
+      "published_at": "2026-12-15T07:30:00-05:00",
+      "url": "daily-docket.html#fifa-citations",
+      "turn": "When lawyer misconduct should cost the client the whole case, not just a fine.",
+      "chat": [
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "Courts run on trust in citations. Fabricated cases — AI or not — waste judges' time and poison the process; serious sanctions protect every honest litigant."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "I agree on the misconduct, but dismissal with prejudice punishes the client for its lawyers' failures. The client loses its antitrust claim without a merits hearing."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "The judge weighed that and found repeated disregard of court orders plus unpaid sanctions. At some point lesser penalties have already failed."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "Then the lesson for pre-law readers is verification: whatever tool drafts it, the lawyer who signs it owns every citation."
+        }
+      ],
+      "type": "curated",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "citations": [
+        {
+          "claim": "Judge Arias-Marxuach dismissed the FIFA lawsuit with prejudice, in part over unpaid sanctions for fabricated citations",
+          "source": "Reuters",
+          "date": "Dec. 14, 2026",
+          "url": "https://www.reuters.com/legal/litigation/fifa-defeats-lawsuit-that-judge-said-was-marred-by-phony-citations-2026-12-14/"
+        },
+        {
+          "claim": "Plaintiffs' lawyers submitted four briefs in March 2025 containing 55 fabricated legal citations",
+          "source": "Reuters",
+          "date": "Dec. 14, 2026",
+          "url": "https://www.reuters.com/legal/litigation/fifa-defeats-lawsuit-that-judge-said-was-marred-by-phony-citations-2026-12-14/"
+        }
+      ],
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/litigation/fifa-defeats-lawsuit-that-judge-said-was-marred-by-phony-citations-2026-12-14/"
+    },
     {
       "id": "ten-commandments",
       "title": "Supreme Court leaves Ten Commandments classroom laws in place",
