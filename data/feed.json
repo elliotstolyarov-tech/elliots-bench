@@ -1,10 +1,346 @@
 {
   "site": "Elliot's Bench",
   "edition": "Week of December 14, 2026",
-  "generated_at": "2026-12-15T12:30:00Z",
-  "last_updated": "2026-12-15T12:30:00Z",
+  "generated_at": "2026-12-17T12:30:00Z",
+  "last_updated": "2026-12-17T12:30:00Z",
   "note": "Curated items carry analysis and Red Rick / Blue Sue takes. Auto-added items are headline + source only, marked developing, with no invented analysis.",
   "items": [
+    {
+      "id": "carroll-westfall",
+      "title": "Court takes up whether the United States replaces Trump in the Carroll case",
+      "dek": "Cert. granted on Westfall Act substitution in the $83.3 million Carroll verdict — a grant, not a merits ruling.",
+      "category": "Presidential liability",
+      "tags": [
+        "Westfall Act",
+        "Defamation",
+        "Supreme Court"
+      ],
+      "published_at": "2026-12-17T07:30:00-05:00",
+      "url": "daily-docket.html#carroll-westfall",
+      "turn": "Whether a president's public denials are official-duty conduct under the Westfall Act decides who the defendant is.",
+      "chat": [
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "The Westfall Act exists so federal officials aren't personally bankrupted for acts within their duties. A president answering a public accusation in public is doing the job — substitute the United States and follow Congress's scheme."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "But 'in the course of duties' has to have a limit. Denying a decades-old personal allegation and attacking her motive isn't executing a law — and two lower courts already rejected substitution."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "Fair — the limit matters, and a grant doesn't decide it. Still, if every official statement about a personal claim stays personal, the shield Congress wrote does very little for a president."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "And if every presidential statement counts as duty, the shield swallows the claim entirely. That's why the scope question, not the underlying verdict, is the case now."
+        }
+      ],
+      "type": "curated",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "citations": [
+        {
+          "claim": "Supreme Court agreed Dec. 16 to hear DOJ's Westfall Act substitution appeal in the $83.3M Carroll case",
+          "source": "Reuters",
+          "date": "Dec. 16, 2026",
+          "url": "https://www.reuters.com/world/supreme-court-takes-up-justice-department-appeal-trump-loss-e-jean-carroll-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "id": "alabama-map",
+      "title": "Court vacates ruling against Alabama's redrawn congressional map",
+      "dek": "The justices vacated the ruling that the map eliminating one of two predominantly Black districts violated the Voting Rights Act and equal protection.",
+      "category": "Voting rights",
+      "tags": [
+        "Redistricting",
+        "Voting Rights Act",
+        "Equal Protection"
+      ],
+      "published_at": "2026-12-17T07:30:00-05:00",
+      "url": "daily-docket.html#alabama-map",
+      "turn": "What is left of a VRA/equal-protection map challenge after the Court's April standard — and how much proof it demands.",
+      "chat": [
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "A panel found intentional discrimination even under the Court's own heightened April standard — and the Court vacated it anyway. What evidence could ever be enough now?"
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "April changed the legal standard, and maps are primarily a state legislative choice. A vacatur applying that standard isn't the Court drawing districts itself."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "Conceded, states draw maps — but the Voting Rights Act and equal protection were supposed to police exactly this: one of two Black districts eliminated in a state that's a quarter Black."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "And conceded on my side: a vacatur is a thin signal, not a full merits opinion explaining the line. Both sides are now litigating in April's shadow."
+        }
+      ],
+      "type": "curated",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "citations": [
+        {
+          "claim": "Supreme Court vacated Dec. 16 the ruling against Alabama's redrawn map",
+          "source": "Reuters",
+          "date": "Dec. 16, 2026",
+          "url": "https://www.reuters.com/world/us-supreme-court-throws-out-ruling-against-alabama-republicans-voting-map-fight-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "id": "nj-magazines",
+      "title": "Court will decide whether New Jersey can cap magazines at 10 rounds",
+      "dek": "Cert. granted from the 3rd Circuit's ruling that New Jersey's magazine ban violates the Second Amendment.",
+      "category": "Second Amendment",
+      "tags": [
+        "Guns",
+        "Magazines",
+        "Supreme Court"
+      ],
+      "published_at": "2026-12-17T07:30:00-05:00",
+      "url": "daily-docket.html#nj-magazines",
+      "turn": "Are magazines protected arms/components under the 2022 framework, and what historical showing must a state make?",
+      "chat": [
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "After the 2022 ruling, the test is text and history. Magazines are components of commonly owned arms — New Jersey needs a real historical tradition for a 10-round cap, not just policy preference."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "States have long regulated especially dangerous weapons and accessories. A capacity limit leaves the firearm itself lawful — that's regulation, not disarmament."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "That's the fair version of your argument, and the line between component and accessory is exactly what the Court has to draw. Note it didn't take the assault-weapons question here."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "Agreed on procedure: this grant decides nothing yet. But whichever way the component line goes will control far more than New Jersey."
+        }
+      ],
+      "type": "curated",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "citations": [
+        {
+          "claim": "Supreme Court agreed Dec. 16 to hear New Jersey's magazine-limit appeal",
+          "source": "Reuters",
+          "date": "Dec. 16, 2026",
+          "url": "https://www.reuters.com/world/us/us-supreme-court-weigh-new-jersey-gun-magazine-restrictions-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "id": "wrestler-optout",
+      "title": "Court denies wrestler's emergency bid; Washington policy stays for now",
+      "dek": "Emergency-relief denial, Alito and Thomas dissenting — not a Title IX merits ruling.",
+      "category": "Title IX",
+      "tags": [
+        "Title IX",
+        "Sports",
+        "Emergency relief"
+      ],
+      "published_at": "2026-12-16T07:30:00-05:00",
+      "url": "daily-docket.html#wrestler-optout",
+      "turn": "Whether Title IX merely permits state bans or affirmatively forbids inclusion policies.",
+      "chat": [
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "Fairness and safety in girls' sports, plus a parental opt-out, are what Title IX's sex-based protections should cover. Two justices dissenting shows urgency was real."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "Emergency relief is extraordinary, both lower courts said no, and June deliberately left inclusion policies open. Denial here settles nothing on the merits."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "Conceded — denial isn't a merits loss, and the underlying case continues."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "And conceded back: June didn't hold inclusion is required either. The merits question is genuinely open."
+        }
+      ],
+      "type": "curated",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "citations": [
+        {
+          "claim": "Supreme Court denied emergency relief in the Washington wrestler case Dec. 15",
+          "source": "Reuters",
+          "date": "Dec. 16, 2026",
+          "url": "https://www.reuters.com/legal/government/us-supreme-court-denies-female-high-school-wrestlers-bid-avoid-transgender-2026-12-16/"
+        }
+      ]
+    },
+    {
+      "id": "flra-channeling",
+      "title": "D.C. Circuit sends federal-worker bargaining fight to the FLRA first",
+      "dek": "2-1 channeling ruling reversing injunctions against the bargaining executive order; merits not finally decided.",
+      "category": "Labor law",
+      "tags": [
+        "FLRA",
+        "Collective bargaining",
+        "Channeling"
+      ],
+      "published_at": "2026-12-16T07:30:00-05:00",
+      "url": "daily-docket.html#flra-channeling",
+      "turn": "Whether the channeling statute covers a challenge to being excluded from the statute altogether.",
+      "chat": [
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "Congress built a specialized labor-relations scheme. Channeling prevents nationwide injunctions of personnel policy from a single district court."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "Channeling to an agency the order itself sidelines risks a forum that can't decide the threshold right. Garcia's dissent names that circularity."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "Fair point on the threshold question — but FLRA decisions remain judicially reviewable, so courts are delayed, not eliminated."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "And Congress did create the channel; courts usually enforce it. The fight is whether it covers exclusion from the statute itself."
+        }
+      ],
+      "type": "curated",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "citations": [
+        {
+          "claim": "D.C. Circuit reversed injunctions and channeled bargaining claims to the FLRA Dec. 15",
+          "source": "Reuters",
+          "date": "Dec. 15, 2026",
+          "url": "https://www.reuters.com/legal/government/us-appeals-court-rejects-union-lawsuits-over-trump-order-curbing-federal-worker-2026-12-15/"
+        }
+      ]
+    },
+    {
+      "id": "kalshi-scotus-request",
+      "title": "Kalshi asks the Supreme Court to vacate state-regulation rulings",
+      "dek": "Kalshi cites new CFTC rules; 24 states say sports gambling is theirs to regulate. A request, not a ruling.",
+      "category": "Prediction markets",
+      "tags": [
+        "Kalshi",
+        "CFTC",
+        "Federalism"
+      ],
+      "published_at": "2026-12-16T07:30:00-05:00",
+      "url": "daily-docket.html#kalshi-scotus-request",
+      "turn": "The definition of 'swap' — and whether an agency definition can move the federalism line Congress drew.",
+      "chat": [
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "If the expert agency now says these are swaps, lower-court rulings built on the old landscape should be reconsidered. That's what vacatur is for."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "An agency rule can't by relabeling move sports gambling — long state-regulated — into federal swaps. Twenty-four states sued over exactly that authority."
+        },
+        {
+          "who": "rick",
+          "name": "Red Rick",
+          "party": "Republican",
+          "text": "Conceded: the rule isn't final and is itself being challenged."
+        },
+        {
+          "who": "sue",
+          "name": "Blue Sue",
+          "party": "Democrat",
+          "text": "And the circuit split makes eventual Supreme Court resolution likely either way."
+        }
+      ],
+      "type": "curated",
+      "status": "curated",
+      "week": "2026-12-14",
+      "audience": [
+        "pre-law",
+        "lawyers",
+        "public"
+      ],
+      "citations": [
+        {
+          "claim": "Kalshi asked the Supreme Court Dec. 15 to vacate state-regulation rulings after new CFTC rules",
+          "source": "Reuters",
+          "date": "Dec. 15, 2026",
+          "url": "https://www.reuters.com/legal/government/kalshi-asks-us-supreme-court-intervene-prediction-markets-disputes-2026-12-15/"
+        }
+      ]
+    },
     {
       "id": "fema-grants",
       "title": "Judge strikes election and immigration strings on FEMA grants",
